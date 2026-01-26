@@ -1,2 +1,2 @@
 # Project4
-If/Else 1-5
+Yellow LED "breathes" unless button is pushed. Red LED "breathes" while the button is held down. 
